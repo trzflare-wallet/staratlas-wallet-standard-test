@@ -8,7 +8,7 @@ import {
   SolanaSignMessageFeature,
   SolanaSignTransaction,
   SolanaSignTransactionFeature,
-} from '@solana/wallet-standard-features';
+} from '@trezoa/wallet-standard-features';
 import {
   StandardConnect,
   StandardConnectFeature,

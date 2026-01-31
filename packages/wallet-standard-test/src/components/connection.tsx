@@ -1,4 +1,4 @@
-import { Connection, ConnectionConfig } from '@solana/web3.js';
+import { Connection, ConnectionConfig } from '@trezoa/web3.js';
 import {
   Accessor,
   createContext,

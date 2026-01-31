@@ -1,7 +1,7 @@
 import {
   SolanaSignMessage,
   SolanaSignMessageFeature,
-} from '@solana/wallet-standard-features';
+} from '@trezoa/wallet-standard-features';
 import { Component, createMemo, createSignal } from 'solid-js';
 import { toast } from 'solid-sonner';
 import SelectWalletComboBox, {

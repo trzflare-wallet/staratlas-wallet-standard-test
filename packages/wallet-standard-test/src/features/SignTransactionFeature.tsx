@@ -2,13 +2,13 @@ import {
   SolanaSignTransaction,
   SolanaSignTransactionFeature,
   SolanaSignTransactionVersion,
-} from '@solana/wallet-standard-features';
+} from '@trezoa/wallet-standard-features';
 import {
   Blockhash,
   PublicKey,
   SystemProgram,
   Transaction,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import { Component, createMemo, createSignal } from 'solid-js';
 import { toast } from 'solid-sonner';
 import { useConnection } from '~/components/connection';

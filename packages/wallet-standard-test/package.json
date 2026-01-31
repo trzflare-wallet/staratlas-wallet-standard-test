@@ -12,9 +12,9 @@
   },
   "dependencies": {
     "@kobalte/core": "^0.13.6",
-    "@solana/wallet-adapter-base": "^0.9.23",
-    "@solana/wallet-standard-features": "^1.2.0",
-    "@solana/web3.js": "^1.95.3",
+    "@trezoa/wallet-adapter-base": "^0.9.23",
+    "@trezoa/wallet-standard-features": "^1.2.0",
+    "@trezoa/web3.js": "^1.95.3",
     "@wallet-standard/app": "^1.0.1",
     "@wallet-standard/base": "^1.0.1",
     "@wallet-standard/features": "1.0.3",

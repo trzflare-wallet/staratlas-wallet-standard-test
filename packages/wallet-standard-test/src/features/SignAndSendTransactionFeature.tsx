@@ -3,13 +3,13 @@ import {
   SolanaSignAndSendTransactionFeature,
   SolanaSignTransaction,
   SolanaSignTransactionVersion,
-} from '@solana/wallet-standard-features';
+} from '@trezoa/wallet-standard-features';
 import {
   Blockhash,
   PublicKey,
   SystemProgram,
   Transaction,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import { Component, createMemo, createSignal } from 'solid-js';
 import { toast } from 'solid-sonner';
 import { useConnection } from '~/components/connection';
@@ -102,7 +102,7 @@ export default ((props) => {
               transaction: transactions[index].serialize({
                 requireAllSignatures: false,
               }),
-              chain: 'solana:mainnet' as const,
+              chain: 'trezoa:mainnet' as const,
             })),
           );
         })
